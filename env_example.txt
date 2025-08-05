@@ -1,0 +1,23 @@
+# 瀏覽器設定
+BROWSER_TYPE=chrome
+HEADLESS=False
+IMPLICIT_WAIT=10
+PAGE_LOAD_TIMEOUT=30
+
+# 爬蟲設定
+DELAY_BETWEEN_REQUESTS=1.0
+MAX_RETRIES=3
+USER_AGENT=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+# 輸出設定
+OUTPUT_DIR=output
+LOG_LEVEL=INFO
+
+# 代理設定（可選）
+# PROXY=127.0.0.1:8080
+
+# 目標網站設定
+BASE_URL=https://example.com
+
+# 資料庫設定（可選）
+# DATABASE_URL=sqlite:///scraper.db 
